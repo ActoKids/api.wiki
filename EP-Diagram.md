@@ -3,19 +3,19 @@
 This is the EP Diagram for the API of the ActoKids project.
 
 .../v1/event
-POST:
-* Success returns the event object - HTTP 201
-* Missing requirement in the event object - HTTP 400
-* Failure to connect to the database - HTTP 500
-* Failure to save the event in the database - HTTP 500
-GET:
-* Success returns a list of event objects - HTTP 200
-* If the event doesn't exist - HTTP 404
-* Failure to connect to the database - HTTP 500
-PUT:
-* Operation not supported - HTTP 405
-DELETE:
-* Operation not supported - HTTP 405
+>POST:
+ * Success returns the event object - HTTP 201
+ * Missing requirement in the event object - HTTP 400
+ * Failure to connect to the database - HTTP 500
+ * Failure to save the event in the database - HTTP 500
+>GET:
+ * Success returns a list of event objects - HTTP 200
+ * If the event doesn't exist - HTTP 404
+ * Failure to connect to the database - HTTP 500
+>PUT:
+ * Operation not supported - HTTP 405
+>DELETE:
+ * Operation not supported - HTTP 405
 
 .../v1/event?parameter(s)=
 POST:
