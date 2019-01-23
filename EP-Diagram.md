@@ -2,7 +2,7 @@
 
 This is the EP Diagram for the API of the ActoKids project.
 
-.../v1/event
+##.../v1/event
 >POST:
  * Success returns the event object - HTTP 201
  * Missing requirement in the event object - HTTP 400
@@ -17,7 +17,7 @@ This is the EP Diagram for the API of the ActoKids project.
 >DELETE:
  * Operation not supported - HTTP 405
 
-.../v1/event?parameter(s)=
+##.../v1/event?parameter(s)=
 >POST:
 * Operation not supported - HTTP 405
 >GET:
@@ -29,7 +29,7 @@ This is the EP Diagram for the API of the ActoKids project.
 >DELETE: 
 * Operation not supported - HTTP 405
 
-.../v1/event/{eventID}
+##.../v1/event/{eventID}
 >POST:
 * Operation not supported - HTTP 405
 >GET:
