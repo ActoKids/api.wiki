@@ -15,4 +15,4 @@ Total = $20.55
 
 Test for DynamoDB and Lambda:
 
-Because this mostly seemed a waste of helping the team I also implemented a demo with DynamoDB and Lambda and helped my group get a demo working.  One problem we had was CORS, I found a way for the demo to work but we could use an explanation or lecture of how to set this up correctly.  Here is the repo to see the code -> ...
+Because this mostly seemed a waste of helping the team I also implemented a demo with DynamoDB and Lambda and helped my group get a demo working.  One problem we had was CORS, I found a way for the demo to work but we could use an explanation or lecture of how to set this up correctly.  Here is the repo to see the code -> https://github.com/T-travis/Lambda-DynamoDB-Demo
