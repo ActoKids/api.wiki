@@ -1,0 +1,5 @@
+Test for DocumentDB and Lambda:
+
+To start the cost for one day of testing was already about 60$, so using DocumentDB is a no go. On-Demand Instances let you pay by the hour so the cost was mostly for the time on. For this demo I opened a DocumentDB cluster, EC2 instance, and two Lambda functions. With the EC2 instance I was able to read and write to the database using SSH however with the Lambda functions I kept receiving 500 response (internal server error). A major problem is how new DocuementDB is and this results in a lack of documentation and online resources. The only way to get help is to open a support ticket but this seems pointless at the price of using the service for only one day being 40$. My recommendation is to run from DocumentDB and never use it. Using a regular EC2 with MongoDB would be much cheaper.
+
+For the demo I used this website, https://hackernoon.com/building-a-serverless-rest-api-with-node-js-and-mongodb-2e0ed0638f47, as a start but only used what was needed.
