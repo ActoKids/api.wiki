@@ -54,7 +54,7 @@ To start the cost for testing was already about 60$ (40$ from Zak's repo and 20$
 For the demo I used this website, https://hackernoon.com/building-a-serverless-rest-api-with-node-js-and-mongodb-2e0ed0638f47, as a start but only used what was needed.
 
 BILLING DETAILS FOR MY ACCOUNT (not including Zak's)
-Amazon DocumentDB (with MongoDB compatibility) $20.55
+Amazon DocumentDB (with MongoDB compatibility) $20.55\n
 $0.021 per additional GB-month of backup storage exceeding free allocation for Amazon DocumentDB0.000002 GB-Mo$0.00
 $0.10 per GB-month of consumed storage (Amazon DocumentDB)0.000002 GB-Mo$0.00
 $0.20 per 1 million I/O requests (Amazon DocumentDB)247,553 IOs$0.05
