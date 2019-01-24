@@ -1,4 +1,4 @@
-![EP Diagram](https://user-images.githubusercontent.com/23545971/51616742-981ba680-1edf-11e9-9d7e-8037e28ab7db.png)
+![EP Diagram](https://user-images.githubusercontent.com/23545971/51700669-92e45780-1fc4-11e9-96f3-6acab1f2bc63.png)
 
 This is the EP Diagram for the API of the ActoKids project.
 
