@@ -18,19 +18,6 @@ This is the EP Diagram for the API of the ActoKids project.
  * Operation not supported - HTTP 405
 
 
-## .../v1/event?parameter(s)=
-### POST:
-* Operation not supported - HTTP 405
-### GET:
-* Success returns a list of event objects - HTTP 200
-* Invalid parameter(s) - HTTP 400
-* Failure to connect to the database - HTTP 500
-### PUT:
-* Operation not supported - HTTP 405
-### DELETE: 
-* Operation not supported - HTTP 405
-
-
 ## .../v1/event/{eventID}
 ### POST:
 * Operation not supported - HTTP 405
@@ -50,6 +37,20 @@ This is the EP Diagram for the API of the ActoKids project.
 * Invalid eventID - HTTP 400
 * Event not found - HTTP 404
 * Failure to connect to the database - HTTP 500
+
+
+## .../v1/event/eventFilter
+### POST:
+* Operation not supported - HTTP 405
+### GET:
+* Success returns a list of event objects - HTTP 200
+* Invalid parameter(s) - HTTP 400
+* Failure to connect to the database - HTTP 500
+### PUT:
+* Operation not supported - HTTP 405
+### DELETE: 
+* Operation not supported - HTTP 405
+
 
 ### Event Object Definition
 The event object is defined by the [Data Model](https://github.com/ActoKids/api/wiki/Data-Model)
