@@ -1,6 +1,6 @@
 DELETE Demo using Lambda and DynamoDB:
 
-GET
+GET:
 curl -X GET https://86qw6wvrh2.execute-api.us-west-2.amazonaws.com/api/messages
 
 
