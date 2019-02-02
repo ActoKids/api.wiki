@@ -1,23 +1,13 @@
-DELETE Demo using Lambda and DynamoDB:
+DELETE Event item from DynamoDB:
 
-GET:
-curl -X GET https://86qw6wvrh2.execute-api.us-west-2.amazonaws.com/api/messages
+DELETE Example:
+curl -v -H "Content-Type:application/json" -X DELETE https://wkyrrytkac.execute-api.us-west-2.amazonaws.com/v1/event/{eventID} -d '{"id":"1", "approved": "pending"}'
 
+**Things to consider:**
+* The "id" is the Primary Key and the "approved" is the Sort Key.  This brings up the question for what we will ultimately use for the Sort Key to help retrieving of Events. 
 
-DELETE message: add an id from the GET request where the XXXXXX are
-curl -v -H "Content-Type:application/json" -X DELETE https://86qw6wvrh2.execute-api.us-west-2.amazonaws.com/api/DeleteMessage -d '{"id":"XXXXXXXXXXXXXXX"}'
+* Deleting works and returns a status code 200 along with the deleted output for the user.  These brings up the question, what to return to the client upon success? 
 
+* For failure there are three responses in the Swagger file I have failed to implement as of yet.  These are 400 for an invalid id, 404 for an event not found, and 500 for db connection problems.  
 
-For this week I looked into using Lambda to delete an item from a DynamoDB table.  The above curl examples are to show this working.  The first get request will get all items from which you can take an id number and use it in the second curl example and delete that item.  To make sure it was deleted just call the first curl example again.
-
-For this demo to work I needed a Role for DynamoDB with a Inline Policy of "DelteItem".  This role must be assigned to the Lambda function so it has permission to delete items from a DynamoDB table.
-
-The DynamoDB table called Messages has items with an "ID" property and a "Message" property like so:
-    {
-        "ID": "0-2345-11e9-89b9-ebe045d5c59a",
-        "Message": "Some text message"
-    }
-
-For deleting one of these Message items you only need the ID.  For our case an example of this could be if we give "events" a unique uid as their primary key, then if and when they are denied completely they could be deleted.  
-
-If you want to see the code for the Lambda functions I have stored them for reference here -> https://github.com/ActoKids/api/tree/travis_feature/db_research
+* Last, /v1/event/{eventID} is for DELETE, GET, and PUT.  So I need to find the proper way to test for each type of call. 
