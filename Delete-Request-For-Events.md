@@ -5,7 +5,7 @@ curl -v -H "Content-Type:application/json" -X DELETE https://utm0eolzl6.execute-
 
 To view the code for the function got to this [branch](https://github.com/ActoKids/api/tree/travis_feature/sprint2-delete-lambda-dynamodb/sprint-2-dynamodb-deleteItem).
 
-**Things to consider:**
+**Things to consider moving forward:**
 * The "id" is the Primary Key and the "approved" is the Sort Key.  This brings up the question for what we will ultimately use for the Sort Key to help retrieving of Events. 
 
 * Deleting works and returns a status code 200 along with the deleted output for the user.  These brings up the question, what to return to the client upon success? 
