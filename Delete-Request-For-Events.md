@@ -3,6 +3,8 @@ DELETE Event item from DynamoDB:
 DELETE Example (THIS DEMO ONLY WORKS ONCE!):
 curl -v -H "Content-Type:application/json" -X DELETE https://utm0eolzl6.execute-api.us-west-2.amazonaws.com/v1/events/{eventID} -d '{"id":"1", "approved": "approved"}'
 
+To view the code for the function got to this [body](https://github.com/ActoKids/api/tree/travis_feature/sprint2-delete-lambda-dynamodb/sprint-2-dynamodb-deleteItem).
+
 **Things to consider:**
 * The "id" is the Primary Key and the "approved" is the Sort Key.  This brings up the question for what we will ultimately use for the Sort Key to help retrieving of Events. 
 
