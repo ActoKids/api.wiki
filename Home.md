@@ -1,5 +1,7 @@
 Welcome to the api wiki!
 
+* [AWS Setup](https://github.com/ActoKids/api/wiki/AWS-Setup)
+
 * [Data Model](https://github.com/ActoKids/api/wiki/Data-Model)
 
 * [EP Diagram](https://github.com/ActoKids/api/wiki/EP-Diagram)
