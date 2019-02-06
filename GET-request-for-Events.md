@@ -9,8 +9,8 @@ curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/e
 * The "id" is passed as the request path parameter.
 * Event id 1 and 2 are valid and will return data.
 * Failures responses: 
- * Error 404 for an event not found. 
- * Error 500 for Failure to connect or retrieve from the database. 
+  * Error 404 for an event not found. 
+  * Error 500 for Failure to connect or retrieve from the database. 
 
 To view the code for the function got to this branch.
 
