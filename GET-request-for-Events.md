@@ -4,7 +4,7 @@ GET all events:
 `curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/events`
 
 GET event by id:
-curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/events/1'
+curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/events/1
 
 Details about GET requests:
 * The "id" is passed as the request path parameter.
