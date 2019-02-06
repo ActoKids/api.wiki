@@ -12,3 +12,5 @@ To view the code for the function got to this [branch](https://github.com/ActoKi
 
 * For failure there are three responses in the Swagger file I have failed to implement as of yet.  These are 400 for an invalid id, 404 for an event not found, and 500 for db connection problems. As of now I can get a 400 response but it goes to the response body so I need to find a way to map error status codes to the response header as a later task in the next sprint. 
 
+* Also, I need to figure out how to set an api gateway model for the path parameter.
+
