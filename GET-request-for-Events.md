@@ -15,5 +15,5 @@ curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/e
 To view the code for the function got to this branch.
 
 Things to consider moving forward:
-Validation for empty id parameter. This should either go back to the full events page with an error message. 
+* Validation for empty id parameter. This should either go back to the full events page with an error message. 
 Error 400 for an invalid id, if the id field is blank a 502 error will return from API Gateway of an internal server error since the path parameter is missing. 
