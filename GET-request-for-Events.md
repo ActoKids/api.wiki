@@ -6,8 +6,9 @@ GET all events:
 GET event by id:
 curl -v https://8cex032b53.execute-api.us-west-2.amazonaws.com/sprint2_test/v1/events/1'
 
+Details about GET requests:
 * The "id" is passed as the request path parameter.
-* Event id 1 and 2 are valid and will return data.
+* Event id's 1 and 2 are valid and will return data.
 * Failures responses: 
   * Error 404 for an event not found. 
   * Error 500 for Failure to connect or retrieve from the database. 
