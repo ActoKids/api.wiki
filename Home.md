@@ -8,8 +8,8 @@ Welcome to the api wiki!
 
 * [AWS IAM](https://github.com/ActoKids/api/wiki/Adding-Authorization-to-the-API-Gateway-using-Amazon-Cognito)
 
-* [POST](https://github.com/ActoKids/api/wiki/POST-event-to-DynamoDB)
+* [POST](https://github.com/ActoKids/api/wiki/POST-Request-For-Events)
 
-* [DELETE](https://github.com/ActoKids/api/wiki/Delete-Request-For-Events)
+* [DELETE](https://github.com/ActoKids/api/wiki/DELETE-Request-For-Events)
 
 
