@@ -16,4 +16,4 @@ Welcome to the api wiki!
 
 * [DELETE](https://github.com/ActoKids/api/wiki/DELETE-Request-For-Events)
 
-
+* [RBAC](https://github.com/ActoKids/api/wiki/Role-Based-Access-Control)
