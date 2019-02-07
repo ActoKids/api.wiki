@@ -4,7 +4,7 @@
 ![](https://i.imgur.com/pL1kN98.jpg)
 3. If the domain was registered using something other than AWS Route 53 (e.g. Google Domains), use the management tools of the third-party registrar to configure custom nameservers.  
 4. Replace the default values with those provided by AWS.
-https://i.imgur.com/XGGPRHX.jpg
+![](https://i.imgur.com/XGGPRHX.jpg)
 5. Use AWS Certificate Manager to request a certificate.  NOTE: for an Edge-optimized API you must request a certificate from within the US East (N. Virginia region).  Certificate creation can take 30 minutes or more.
      * Click "Request Certificate".  
      * On the next page, select "Request a public certificate" and  click the "Request a certificate button"
