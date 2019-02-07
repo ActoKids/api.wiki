@@ -14,9 +14,10 @@ https://i.imgur.com/XGGPRHX.jpg
 * On the next page, the validation status for your domain will be "Pending validation".  Click the black arrow beside your domain name and click, "Create record in Route 53".  A modal will appear.  Click "Create".
 * Click "Continue".  That status will say "Pending validation" for up to 30 minutes.  You may need to refresh the page to see the updated status.
 6. Once you have  a valid certificate, return to the region where your API is hosted and open the API Gateway console.  
-* Select "Custom Domain Names" from the menu on the left
-* Click "Create Custom Domain Name"
-* Select "HTTP", enter your domain name (e.g. api.example.com), select "Edge optimized", select your newly-created certificate from the dropdown, and click "Save".
+     * Select "Custom Domain Names" from the menu on the left
+     * Click "Create Custom Domain Name"
+     * Select "HTTP", enter your domain name (e.g. api.example.com), select "Edge optimized", select your newly-created 
+     certificate from the dropdown, and click "Save".
 
 
 
