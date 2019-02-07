@@ -8,6 +8,8 @@
 ![](https://i.imgur.com/7w8cUPo.png)
 # Create role to attach API Full Access permission
 ![](https://i.imgur.com/5PDKOsT.png)
+# Add role to Cognito User Pool Superadmin Group
+![](https://i.imgur.com/7fwU0SW.png)
 # Change API Authorization to AWS_IAM
 ![](https://i.imgur.com/H863VV1.png)
 
