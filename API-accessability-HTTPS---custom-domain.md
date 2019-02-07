@@ -24,7 +24,7 @@
 6.  While the ACM certificate is initializing (this will take up to 40 minutes), copy the "Target Domain Name" and go to the Route 53 console.
      * Go to the Hosted Zone for your domain
      * Click "Create Record Set"
-     * For Name, enter "api" -- the record you create will be api.yourdomainname.com
+     * For Name, enter "api" (the record you create will be api.yourdomainname.com)
      * For Alias, select "Yes"
      * For Alias Target, enter the Target Domain Name that you copied from the API gateway
      * Click create
