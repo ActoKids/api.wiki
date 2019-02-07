@@ -18,11 +18,19 @@ https://i.imgur.com/XGGPRHX.jpg
      * Select "Custom Domain Names" from the menu on the left
      * Click "Create Custom Domain Name"
      * Select "HTTP", enter your domain name (e.g. api.example.com), select "Edge optimized", select your newly-created 
-     certificate from the dropdown, and click "Save".
+     certificate from the dropdown.
+     * Optional: Expand "Base Path Mappings" and add one or more base paths (e.g. /v1) and select a stage (e.g. prod, dev, default)
+     * Click "Save"
+7.  While the ACM certificate is initializing (this will take up to 40 minutes), copy the "Target Domain Name" and go to the Route 53 console.
+     * Go to the Hosted Zone for your domain
+     * Click "Create Record Set"
+     * For Name, enter "api" -- the record you create will be api.yourdomainname.com
+     * For Alias, select "Yes"
+     * For Alias Target, enter the Target Domain Name that you copied from the API gateway
+     * Click create
+8.  Once the ACM certificate has initialized, test your API in the browser.  If you added a base path, and your API was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https).
 
 
 
-
-6. 
 
 
