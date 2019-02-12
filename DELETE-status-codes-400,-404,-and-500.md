@@ -17,4 +17,4 @@
 - This call results in a 400 response for invalid input (not uuid version 1):
 `curl -v -H "Content-Type:application/json" -X DELETE https://utm0eolzl6.execute-api.us-west-2.amazonaws.com/v1/events/1`
 
-This Github [branch](https://github.com/ActoKids/api/tree/travis_feature/sprint3/sprint3/events) is only a copy of the index.js file stored in AWS for Toddy's viewing.
+This is the Github [branch](https://github.com/ActoKids/api/tree/travis_feature/sprint3/sprint3/events).
