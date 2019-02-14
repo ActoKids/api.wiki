@@ -25,13 +25,13 @@ Travis CI supports uploading to AWS Lambda.
 
 **A minimal configuration is:**
 
-{{{deploy:}}}
-{{{  provider: lambda}}}
-{{{  function_name: "lambda-test"}}}
-{{{  region: "us-east-1"}}}
-{{{  role: "your role"}}}
-{{{  runtime: "nodejs4.3"}}}
-{{{  handler_name: "handler"}}}
+deploy:
+  provider: lambda
+  function_name: "lambda-test"
+  region: "us-east-1"
+  role: "your role"
+  runtime: "nodejs4.3"
+  handler_name: "handler"
 
 You have to have an ARN role with policies attached with Lambda permission to deploy it on AWS Lambda.
 
