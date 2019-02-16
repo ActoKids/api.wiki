@@ -1,5 +1,6 @@
 ## Required AWS services for operation:
 * API Gateway
+* Route 53
 * Certificate Manager
 * Lambda
 * DynamoDB
