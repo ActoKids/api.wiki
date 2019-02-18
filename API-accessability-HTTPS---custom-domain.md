@@ -6,7 +6,7 @@
 3. If the domain was registered using something other than AWS Route 53 (e.g. Google Domains), use the management tools of the third-party registrar to configure custom nameservers.  Replace the default values with those provided by AWS.
 ![](https://i.imgur.com/XGGPRHX.jpg)
 
-4. Use AWS Certificate Manager to request a certificate.  **NOTE: If you are setting up an "Edge-optimized" API,  you must request a certificate from within the US East (N. Virginia) region, even if the API is hosted elsewhere.  However, if you are setting up a "Regional API", you must request a certificate from the _**same **_region in which the API is hosted.  Change to the appropriate region before proceeding.**    
+4. Use AWS Certificate Manager to request a certificate.  **NOTE: If you are setting up an "Edge-optimized" API,  you must request a certificate from within the US East (N. Virginia) region, even if the API is hosted elsewhere.  However, if you are setting up a "Regional API", you must request a certificate from the SAME region in which the API is hosted.  Change to the appropriate region before proceeding.**    
      * Click "Request Certificate".  
      * On the next page, select "Request a public certificate" and  click the "Request a certificate button"
      * On the "Add domain names" page, enter the domain name for the api -- e.g. api.example.com
