@@ -18,7 +18,7 @@ AWS offers "edge optimized" and "regional" API deployment options. A "regional" 
      * If all looks good, select "Confirm and Request". **NOTE: At this point, you may encounter an error that reads,  "Something went wrong.  Cannot request more certificates in this account. Contact Customer Service for details".  This is a known bug -- see this forum thread for details:  https://forums.aws.amazon.com/thread.jspa?messageID=867556 . To resolve the issue, you must contact Customer Support and request that they increase the limit on the number of certificates you can request.**
      * On the next page, the validation status for your domain will be "Pending validation".  Click the black arrow beside 
        your domain name and click, "Create record in Route 53".  A modal will appear.  Click "Create".
-     * Click "Continue".  That status will say "Pending validation" for up to 30 minutes.  You may need to refresh the 
+     * Click "Continue".  Status will say "Pending validation" for up to 30 minutes.  You may need to refresh the 
        page to see the updated status.
 5. Once you have  a valid certificate, return to the region where your API is hosted (if necessary) and open the API Gateway console.  
      * Select "Custom Domain Names" from the menu on the left
