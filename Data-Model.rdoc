@@ -26,7 +26,6 @@
                                 targeted-available for this event”,
              “event_status”: “pending approval, approved, cancelled”,
              “approver”: “this is the name of the admin that approved the event”,
-	     “created_timestamp”: “this is the date/timestamp from when a scraped record was created”
-            }
+	     “created_timestamp”: “this is the date/timestamp from when a scraped record was created” }
      }
 ];
