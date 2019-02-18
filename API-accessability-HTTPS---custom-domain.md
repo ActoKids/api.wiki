@@ -6,17 +6,12 @@
 3. If the domain was registered using something other than AWS Route 53 (e.g. Google Domains), use the management tools of the third-party registrar to configure custom nameservers.  Replace the default values with those provided by AWS.
 ![](https://i.imgur.com/XGGPRHX.jpg)
 
-4. Use AWS Certificate Manager to request a certificate.  **NOTE:** If you are setting up an "Edge-optimized" API,  you must request a certificate from within the US East (N. Virginia) region, even if the API is hosted elsewhere.  However, if you are setting up a "Regional API", you must request a certificate from the _same _region in which the API is hosted.  Change to the appropriate region before proceeding.    
+4. Use AWS Certificate Manager to request a certificate.  **NOTE: If you are setting up an "Edge-optimized" API,  you must request a certificate from within the US East (N. Virginia) region, even if the API is hosted elsewhere.  However, if you are setting up a "Regional API", you must request a certificate from the _same _region in which the API is hosted.  Change to the appropriate region before proceeding.**    
      * Click "Request Certificate".  
      * On the next page, select "Request a public certificate" and  click the "Request a certificate button"
      * On the "Add domain names" page, enter the domain name for the api -- e.g. api.example.com
      * On the "Select Validation Method" page, select "DNS validation" and click "Review".
-     * If all looks good, select "Confirm and Request"
-       **NOTE:** At this point, you may encounter the following error: "Something went wrong.  Cannot request more 
-        certificates in this account. Contact Customer Service for details.  This is a known bug -- see this forum thread 
-        for details:  https://forums.aws.amazon.com/thread.jspa?messageID=867556
-        To resolve the issue, you must contact Customer Support and request that they increase the limit on the number of 
-        certificates you can request.
+     * If all looks good, select "Confirm and Request". **NOTE: At this point, you may encounter the following error: Something went wrong.  Cannot request more certificates in this account. Contact Customer Service for details.  This is a known bug -- see this forum thread for details:  https://forums.aws.amazon.com/thread.jspa?messageID=867556 . To resolve the issue, you must contact Customer Support and request that they increase the limit on the number of certificates you can request.**
      * On the next page, the validation status for your domain will be "Pending validation".  Click the black arrow beside 
        your domain name and click, "Create record in Route 53".  A modal will appear.  Click "Create".
      * Click "Continue".  That status will say "Pending validation" for up to 30 minutes.  You may need to refresh the 
