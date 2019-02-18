@@ -1,6 +1,6 @@
 AWS offers "edge optimized" and "regional" API deployment options. A "regional" API endpoint is accessed from the same AWS region in which the API itself is deployed; an "edge-optimized" endpoint is accessed via a CloudFront distribution (i.e. via a CDN). Then, when you create a custom domain for the API, you are once again given the option of choosing an "edge-optimized" or "regional" endpoint configuration.  The custom domain endpoint configuration will supersede the original endpoint configuration.  See this Stack Overflow thread for a more detailed explanation: https://stackoverflow.com/questions/49826230/regional-edge-optimized-api-gateway-vs-regional-edge-optimized-custom-domain-nam
 
-## Steps to create a custom domain for a regional or edge-optimized API
+## Steps to create a custom domain for an API Gateway API
 
 1. Register a domain name using the registrar of your choice.
 
