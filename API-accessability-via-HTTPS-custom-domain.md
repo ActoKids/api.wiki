@@ -1,5 +1,6 @@
-AWS offers "edge optimized" as well as "regional" API deployment options. A "regional" API endpoint is accessed from the same AWS region in which the API itself is deployed; an "edge-optimized" endpoint is accessed via a CloudFront distribution (i.e. via a CDN). Then, when you create a custom domain for the API, you are once again given the option of choosing an "edge-optimized" or "regional" endpoint configuration.  The custom domain endpoint configuration will supersede the original endpoint configuration.  See this Stack Overflow thread for a more detailed explanation: https://stackoverflow.com/questions/49826230/regional-edge-optimized-api-gateway-vs-regional-edge-optimized-custom-domain-nam
+AWS offers "edge optimized" and "regional" API deployment options. A "regional" API endpoint is accessed from the same AWS region in which the API itself is deployed; an "edge-optimized" endpoint is accessed via a CloudFront distribution (i.e. via a CDN). Then, when you create a custom domain for the API, you are once again given the option of choosing an "edge-optimized" or "regional" endpoint configuration.  The custom domain endpoint configuration will supersede the original endpoint configuration.  See this Stack Overflow thread for a more detailed explanation: https://stackoverflow.com/questions/49826230/regional-edge-optimized-api-gateway-vs-regional-edge-optimized-custom-domain-nam
 
+## Steps to create a custom domain for a regional or edge-optimized API
 
 1. Register a domain name using the registrar of your choice.
 
@@ -19,21 +20,24 @@ AWS offers "edge optimized" as well as "regional" API deployment options. A "reg
        your domain name and click, "Create record in Route 53".  A modal will appear.  Click "Create".
      * Click "Continue".  That status will say "Pending validation" for up to 30 minutes.  You may need to refresh the 
        page to see the updated status.
-5. Once you have  a valid certificate, return to the region where your API is hosted and open the API Gateway console.  
+5. Once you have  a valid certificate, return to the region where your API is hosted (if necessary) and open the API Gateway console.  
      * Select "Custom Domain Names" from the menu on the left
      * Click "Create Custom Domain Name"
-     * Select "HTTP", enter your domain name (e.g. api.example.com), select "Edge optimized", select your newly-created 
-     certificate from the dropdown.
-     * Optional: Expand "Base Path Mappings" and add one or more base paths (e.g. /v1) and select a stage (e.g. prod, dev, default)
-     * Click "Save"
-6.  While the ACM certificate is initializing (this will take up to 40 minutes), copy the "Target Domain Name" and go to the Route 53 console.
+     * Select "HTTP" and enter your domain name (e.g. api.example.com)
+     * Select "Edge optimized" or "Regional", as appropriate.
+     * Select your newly-created certificate from the drop-down.
+     * Click "Save".  **Note: If you are creating an edge-optimized endpoint configuration, it make take up to 40 minutes 
+       ** to initialize.**
+     * Once the custom domain name has been created, Click "Show Base Path Mappings" and add one or more base paths (e.g. 
+       /v1) and select a stage (e.g. prod, dev, default).  
+6.  Copy the "Target Domain Name" and go to the Route 53 console.
      * Go to the Hosted Zone for your domain
      * Click "Create Record Set"
      * For Name, enter "api" (the record you create will be api.yourdomainname.com)
      * For Alias, select "Yes"
      * For Alias Target, enter the Target Domain Name that you copied from the API gateway
      * Click create
-7.  Once the ACM certificate has initialized, test your API in the browser.  If you added a base path, and your API was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https).
+7.  Test your API in the browser.  If you added a base path, and your API was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https).  
 
 
 
