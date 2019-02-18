@@ -27,7 +27,7 @@ AWS offers "edge optimized" and "regional" API deployment options. A "regional" 
      * Select "Edge optimized" or "Regional", as appropriate.
      * Select your newly-created certificate from the drop-down.
      * Click "Save".  **Note: If you are creating an edge-optimized endpoint configuration, it make take up to 40 minutes 
-       ** to initialize.**
+       to initialize.**
      * Once the custom domain name has been created, Click "Show Base Path Mappings" and add one or more base paths (e.g. 
        /v1) and select a stage (e.g. prod, dev, default).  
 6.  Copy the "Target Domain Name" and go to the Route 53 console.
