@@ -12,4 +12,4 @@ Actual Time: 2 hours
 These can not be viewed as of now because of **permission problems** with out school AWS account.
 
 Here is the [branch](https://github.com/ActoKids/api/tree/travis_feature/sprint3) to view logging implementation
-Here is the [PR](https://github.com/ActoKids/api/pull/30) 
+
