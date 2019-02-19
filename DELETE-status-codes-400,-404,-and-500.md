@@ -1,8 +1,5 @@
 Add ability for api DELETE request to return appropriate status codes 400, 404, and 500.
 
-Time estimated: 6 hours
-Actual Time:       7 hours
-
 **Sprint Summary:**
 
 - I was able to get the api call to return 404 for event not found, 400 for invalid input parameter, and 500 for Internal Server Error.  To get this to work I had to enable "Use Lambda Proxy integration" in the api gateway so this should be looked more.
