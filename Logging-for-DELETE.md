@@ -6,8 +6,6 @@ Log relevant information to CloudWatch for DELETE.  Here is how we are implement
 - console.error() for errors
 - console.log() for non-errors
 
-Time estimated: 4 hours
-Actual Time: 2 hours
 
 These can not be viewed on CloudWatch as of now because of **permission problems** with out school AWS account.
 
