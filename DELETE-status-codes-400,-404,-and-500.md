@@ -22,5 +22,5 @@ Actual Time:       7 hours
 - This call results in a 400 response for invalid input (not uuid version 1):
 `curl -v -H "Content-Type:application/json" -X DELETE https://s0fwtr81ia.execute-api.us-east-2.amazonaws.com/v1/events/4`
 
-This is the Github branch -> [travis_feature/sprint3](https://github.com/ActoKids/api/tree/travis_feature/sprint3).
+This is the Github branch -> [travis_feature/sprint3](https://github.com/ActoKids/api/blob/travis_feature/sprint3/travis-sprint3/events/index.js).
 
