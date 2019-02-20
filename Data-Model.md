@@ -1,5 +1,5 @@
 # "event":
-    “event_id”: “this is the event id”,
+    "event_id": "this is the event id",
     **“user_name”**: “this is the name of the user that is entering the event”,
     **“event_name”**: “this is the short-name for the event, e.g., Fun with Yoga, Soccer, Art Walk”,
     “event_link”: “this is the website for the event(s)”,
