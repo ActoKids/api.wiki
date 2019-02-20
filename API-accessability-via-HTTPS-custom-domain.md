@@ -30,7 +30,7 @@ AWS offers "edge optimized" and "regional" API deployment options. A "regional" 
        to initialize.**
      * Once the custom domain name has been created, click "Show Base Path Mappings" and add one or more base paths.  For 
        the Path, specify a version (e.g. /v1); for the Destination, select the API that you wish to attach to the custom 
-       endpoint; and for the State, select your active deployment stage (e.g. prod, dev, default).  
+       endpoint; and for the Stage, select your active deployment stage (e.g. prod, dev, default).  
 6.  Copy the "Target Domain Name" and go to the Route 53 console.
      * Go to the Hosted Zone for your domain
      * Click "Create Record Set"
