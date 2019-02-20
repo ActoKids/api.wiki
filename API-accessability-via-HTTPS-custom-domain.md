@@ -38,7 +38,7 @@ AWS offers "edge optimized" and "regional" API deployment options. A "regional" 
      * For Alias, select "Yes"
      * For Alias Target, enter the Target Domain Name that you copied from the API gateway
      * Click create
-7.  Test your API in the browser.  If you added a base path, and your API was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https).  
+7.  Test your API in the browser.  If you added a base path, and your API Resource was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https).  
 
 
 
