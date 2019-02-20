@@ -34,11 +34,11 @@ AWS offers "edge optimized" and "regional" API deployment options. A "regional" 
 6.  Copy the "Target Domain Name" and go to the Route 53 console.
      * Go to the Hosted Zone for your domain
      * Click "Create Record Set"
-     * For Name, enter "api" (the record you create will be api.yourdomainname.com)
+     * For Name, enter "api" (the record you create will be api.yourdomainname.whatever)
      * For Alias, select "Yes"
      * For Alias Target, enter the Target Domain Name that you copied from the API gateway
      * Click create
-7.  Test your API in the browser.  If you added a base path, and your API Resource was called "ping", you would enter the following: api.yourdomainname.com/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection (i.e. from https://api.yourdomainname.com/v1/ping).  
+7.  Test your API in the browser.  If you added a base path of v1, and your API Resource was called "ping", you would enter the following: https://api.yourdomainname.whatever/v1/ping.  If everything went smoothly, the browser should return the expected response from a secure connection.  **Note: custom endpoints attached to regional APIs do not automatically redirect http requests to https**  
 
 
 
