@@ -1,5 +1,13 @@
 For AWS API setup see this [link](https://github.com/ActoKids/api/wiki/AWS-Setup).
 
+**NOTE: To be able to see CloudWatch Logs if you don't have CloudWatch permissions**
+
+1. Go to Lambda Management Console in the AD 440 AWS account
+2. Select ak-api-zak-lambda Function from the list
+3. Top right corner - make sure zakSprint3GETAllEvents test is selected
+4. Run the test - Expand Execution Result pane
+5. Review CloudWatch code logs from the Log Output section at the bottom.
+
 GET all events (school AWS account):
 `curl -v https://91i4hx5677.execute-api.us-east-2.amazonaws.com/Sprint3/v1/events`
 
