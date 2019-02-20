@@ -18,6 +18,3 @@ POST example curl:
 * API Gateway model needs more updating. Swagger suggests formats/patterns for some parameters, but I couldn't get all of them working properly with API Gateway. 
 * OpenAPI 3.0 says nullable: true is a valid parameter field, but I couldn't get it to work in Swagger or API Gateway. Wanted to use it for the picture_url so that null could be passed instead of "none" since "" gets rejected in API Gateway.
 * API response codes need work to match Swagger. Didn't have enough time to figure those out. 
-
-### Sprint 2 - Branch Code for API Gateway model and Lambda function: [link](https://github.com/ActoKids/api/tree/alex_feature/sprint2_POSTmethod)
-### Updated - Branch Code for API Gateway model and Lambda function: [link](https://github.com/ActoKids/api/tree/alex_feature/event_model_update)
