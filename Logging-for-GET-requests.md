@@ -1,6 +1,5 @@
 For AWS API setup see this [link](https://github.com/ActoKids/api/wiki/AWS-Setup).
 
-# GET event object to DynamoDB
 GET all events (school AWS account):
 `curl -v https://91i4hx5677.execute-api.us-east-2.amazonaws.com/Sprint3/v1/events`
 
