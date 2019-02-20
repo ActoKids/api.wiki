@@ -2,10 +2,10 @@ For AWS API setup see this [link](https://github.com/ActoKids/api/wiki/AWS-Setup
 
 # POST event object to DynamoDB
 GET example curl:
-> curl -v -X GET https://api.enshaedn.com/v1/events
+> curl -v -X GET https://le0bmpbz41.execute-api.us-east-2.amazonaws.com/1box/events
 
 POST example curl:
-> curl -H "Content-Type:application/json" -X POST -d '{"event_id":"temp","user_name":"Enshaedn","event_name":"Class Demo","event_link":"actokids.org","activity_type":"Art","description":"Demo of POST method to DynamoDB - updated.","org_name":"NSC","location_name":"North Seattle College","location_address":"1280 Harrison St, Seattle, WA 98109","contact_name":"Alex","contact_phone":"206-579-6806","contact_email":"alexclontz@enshaedn.com","start_date_time":"2019-02-13T18:00:00.000Z","end_date_time":"2019-02-13T20:45:00.000Z","frequency":"Weekly","cost":0.00,"picture_url":"none","min_age":20,"max_age":50,"disability_types":["Mobility"],"event_status":"Declined","approver":"Toddy","created_timestamp":"2019-02-10T14:43:00.000Z"}' https://api.enshaedn.com/v1/events
+> curl -H "Content-Type:application/json" -X POST -d '{"event_id":"temp","user_name":"Enshaedn","event_name":"Class Demo","event_link":"actokids.org","activity_type":"Art","description":"Demo of POST method to DynamoDB - updated.","org_name":"NSC","location_name":"North Seattle College","location_address":"1280 Harrison St, Seattle, WA 98109","contact_name":"Alex","contact_phone":"206-579-6806","contact_email":"alexclontz@enshaedn.com","start_date_time":"2019-02-13T18:00:00.000Z","end_date_time":"2019-02-13T20:45:00.000Z","frequency":"Weekly","cost":0.00,"picture_url":"none","min_age":20,"max_age":50,"disability_types":["Mobility"],"event_status":"Declined","approver":"Toddy","created_timestamp":"2019-02-10T14:43:00.000Z"}' https://le0bmpbz41.execute-api.us-east-2.amazonaws.com/1box/events
 
 ## Important curl notes:
 * POST curl **only** works on Mac/Linux. I couldn't get it to work in Windows CMD. 
