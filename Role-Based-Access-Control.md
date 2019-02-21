@@ -20,7 +20,7 @@
 ## Get Temporary credentials w/ CLI
 ![](https://i.imgur.com/QIhPtGC.png)
 # Examples
-## User request for resource their permissions allows
+## Standard User request for resource their permissions allows
 ![](https://i.imgur.com/A78deIB.png)
 ![](https://i.imgur.com/Fyha6NR.png)
 ## Superdamin request on resource #1
