@@ -30,6 +30,8 @@
 ## Superadmin request on resource #2
 ![](https://i.imgur.com/TC0lEEI.png)
 # Test yourself with Postman's AWS Signature
+### [Amazon recommends using Postman when their custom signature is required](https://docs.aws.amazon.com/apigateway/latest/developerguide/how-to-use-postman-to-call-api.html)
+
 > Endpoint #1 (Should work for Standard Admin credentials)
 
 `https://flt5sd48q6.execute-api.us-west-2.amazonaws.com/test/get`
