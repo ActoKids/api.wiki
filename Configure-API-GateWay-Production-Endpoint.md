@@ -2,7 +2,7 @@ Configure API Gateway with domains and SSL for all endpoints for the Production 
 
 **STEPS TO CONFIGURE PROD ENDPOINT:**
 - Find someone from the DevOps to help get permissions and complete this.  Lyndon has experience with this set up.
-- Steps Summarized from Jon's [wiki](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain) to create a custom domain for API Gateway API.  Very good wiki as well.
+- Steps Summarized from Jon's [wiki](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain) to create a custom domain for API Gateway API.  Very good wiki as well.  Go to his wiki if you need more details on the steps.
 - Create Hosted Zone in AWS Route 53 if not already created.
 - Use AWS Certificate Manager to request a certificate.
 - Add custom domain to API Gateway, use regional API deployment option.
