@@ -14,4 +14,5 @@ Configure API Gateway with domains and SSL for all endpoints for the Production 
 
 
 Bug created in devops repo https://github.com/ActoKids/devops/issues/34
+
 Bug created in devops repo https://github.com/ActoKids/devops/issues/35
