@@ -1,13 +1,13 @@
 Configure API Gateway with domains and SSL for all endpoints for the Production environment. 
 
 **STEPS TO CONFIGURE PROD ENDPOINT:**
-- Teammate from the DevOps for this task: Lyndon Pereira
+- Find someone from the DevOps to help get permissions.
 - Steps Summarized from Jon's [wiki](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain) to create a custom domain for API Gateway API.  Very good wiki as well.
-- Hosted Zone in AWS Route 53 was already created.
-- I used AWS Certificate Manager to request a certificate.
-- I added the custom domain to API Gateway, used regional API deployment option.
-- I created a test Lambda in production region, Oregon, to show it is working as you can test below.
-- Lyndon gave me permissions for all of these: Cert. Manager, API Gateway, Lambda so I could complete this sprint.  See bug links below for more info on this.  In short this was because production is in Oregon and the api-team has been in Ohio so I lacked needed permissions for this sprint.
+- Create Hosted Zone in AWS Route 53 if not already created.
+- Use AWS Certificate Manager to request a certificate.
+- Add custom domain to API Gateway, use regional API deployment option.
+- Create a test Lambda in production region, Oregon, to show it is working as you can test below.
+- Get permissions for all of these in us-west-2, Oregon, region: Cert. Manager, API Gateway, Lambda.  See bug links below for more info on this.  
 - **Prod Endpoint DEMO** ->   [https://api.2edusite.com/v1/events](https://api.2edusite.com/v1/events) 
 - The demo may not work after the sprint if the resources are cleaned up.
 - One thing to note, the endpoint only works with https and not http
