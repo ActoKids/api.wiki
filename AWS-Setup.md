@@ -6,5 +6,4 @@
 * DynamoDB
 
 ## Setup will vary depending on specifics
-* [Regional Setup w/ Custom Domain]()
-* [Edge Setup w/ Custom Domain](https://github.com/ActoKids/api/wiki/API-accessability-HTTPS---custom-domain)
+* [Custom Domain(s) for API Gateway](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain)
