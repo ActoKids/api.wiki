@@ -17,5 +17,6 @@
 - Due to having SSL **all** API Gateway custom domains require https:// to work and will return an error with http://.
 - For more detailed step-by-step instructions see this [wiki](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain)
 - If using Regional APIs all resources and certificates must be in the same region.
+- If using Edge Optimized APIs the certificate must be issued from US East-1.
 - Similar to verifying ownership in ACM, to complete the last step above you may need help here as well since it requires Route 53 access. 
 - This wiki is specific to creating custom domain names for API Gateway APIs and does not include details on setting up APIs, Lambda functions, or DynamoDB.
