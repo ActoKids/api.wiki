@@ -15,7 +15,7 @@
 > Example: api-alexc.2edusite.com
 - **All** custom domain names for API Gateway require a valid certificate and cannot be created without one.
 - ACM certificate requests need to be verified via email or DNS. You may need help with this step as you may not have access to either the email inboxes or Route 53 to verify with DNS. 
-- Due to having SSL **all regional** API Gateway custom domains require https:// to work and will return an error with http://.
+- Due to having SSL, **all regional** API Gateway custom domains require https:// to work and will return an error with http://.
 - If using Regional APIs all resources and certificates must be in the same region.
 - If using Edge Optimized APIs the certificate must be issued from US East-1.
 - Similar to verifying ownership in ACM, to complete the last step above you may need help here as well since it requires Route 53 access. 
