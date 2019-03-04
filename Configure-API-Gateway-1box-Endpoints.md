@@ -1,4 +1,4 @@
-### Configure API Gateway with custom domain names and SSL for all endpoints in the 1box environment.
+Configure API Gateway with custom domain names and SSL for all endpoints in the 1box environment.
 
 ## STEPS TO CONFIGURE 1box ENDPOINT(S):
 - Use AWS Certificate Manager (ACM) to request a certificate for the desired custom domain name(s).
