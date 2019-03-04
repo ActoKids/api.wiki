@@ -8,4 +8,5 @@
 ## Setup will vary depending on specifics
 * [Custom Domain(s) for API Gateway](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain)
 * [Production Endpoint Configuration](https://github.com/ActoKids/api/wiki/Configure-API-GateWay-Production-Endpoint)
-* [1box Endpoint Configuration](https://github.com/ActoKids/api/wiki/Configure-API-Gateway-1box-Endpoints)
+* [Development Endpoint Configuration](https://github.com/ActoKids/api/wiki/Configure-API-GateWay-Development-Endpoint)
+* [1box Endpoint Configuration](https://github.com/ActoKids/api/wiki/Configure-API-GateWay-1box-Endpoints)
