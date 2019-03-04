@@ -12,7 +12,7 @@
 ## NOTES:
 - 1box environment custom domain name format: [team]-[firstnamelastinitial].2edusite.com
 > Example: api-alexc.2edusite.com
-- **All** custom domain names for API Gateway require a valid certificate and cannot be created with one.
+- **All** custom domain names for API Gateway require a valid certificate and cannot be created without one.
 - ACM certificate requests need to be verified via email or DNS. You may need help with this step as you may not have access to either the email inboxes or Route 53 to verify with DNS. 
 - Due to having SSL **all** API Gateway custom domains require https:// to work and will return an error with http://.
 - For more detailed step-by-step instructions see this [wiki](https://github.com/ActoKids/api/wiki/API-accessability-via-HTTPS-custom-domain)
