@@ -22,14 +22,14 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
   * In the modal that pops up, click 'Yes, secure this integration'.
   * Scroll down and click the drop-down menu beside 'Generate template' and select 'Method Request passthrough'. This will populate the box with boilerplate code.
   * Click 'Save'. Note: nothing will happen upon clicking 'save' -- that's normal. Use your browser's 'Back' button to return to the Method Execution diagram.
-  * From the Method Execution diagram, click 'Method Response'
-    * Click the 'plus' button beside 'Add Response'
-    * Enter '200' and click the check-mark button.
-    * Click the method name from the Resources tree to return to the Method Execution diagram.
-    * Click to highlight the 'Options' method
-      * For the Integration type, select 'Lambda Function'
-      * Click the 'Save' button
-  *
+* From the Method Execution diagram, click 'Method Response'
+  * Click the 'plus' button beside 'Add Response'
+  * Enter '200' and click the check-mark button.
+  * Click the method name from the Resources tree to return to the Method Execution diagram.
+  * Click to highlight the 'Options' method
+    * For the Integration type, select 'Lambda Function'
+    * Click the 'Save' button
+*  Click the 'Actions' button, select 'Deploy API', choose a Deployment stage, and click 'Deploy'.  
  
 
    
