@@ -11,7 +11,7 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
   * For the Integration type, select 'Lambda Function'.
   * Leave the box beside 'Use Lambda Proxy Integration' unchecked.
   * Select your region
-  * Start typing the name of your Lambda function, the select if from the list that appears beneath
+  * Start typing the name of your Lambda function, then select if from the list that appears beneath
   * Check the box beside 'Use Default Timeout'
   * Click the 'Save' button
   * In the modal that pops up, click 'OK' to add permission to the specified lambda function
@@ -21,8 +21,18 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
   * Click the 'plus' button beside 'Add mapping template, enter 'application/json', and click the check-mark button.
   * In the modal that pops up, click 'Yes, secure this integration'.
   * Scroll down and click the drop-down menu beside 'Generate template' and select 'Method Request passthrough'. This will populate the box with boilerplate code.
-  * Click 'Save' Note: nothing will happen upon clicking 'save' -- that's normal. 
-  * Use your browser's 'Back' button to return to the Method Execution diagram.
+  * Click 'Save'. Note: nothing will happen upon clicking 'save' -- that's normal. Use your browser's 'Back' button to return to the Method Execution diagram.
+  * From the Method Execution diagram, click 'Method Response'
+    * Click the 'plus' button beside 'Add Response'
+    * Enter '200' and click the check-mark button.
+    * Click the method name from the Resources tree to return to the Method Execution diagram.
+    * Click to highlight the 'Options' method
+      * For the Integration type, select 'Lambda Function'
+      * Click the 'Save' button
+  *
+ 
+
+   
 
   
 
