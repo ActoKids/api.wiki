@@ -1,4 +1,4 @@
-Note: This wiki assumes an existing API and an existing Lambda function, set up with an API trigger. 
+Note: This wiki assumes an existing API configured with a custom domain name, and an existing Lambda function.
 
 # Create Resource in API Gateway
 * From the API Gateway console, select the appropriate API from the list of available APIs
@@ -6,5 +6,24 @@ Note: This wiki assumes an existing API and an existing Lambda function, set up 
   * Enter a name for the resource (e.g  'eventsFilter').  This will also be the Resource Path name.
   * Check the box beside 'Enable API Gateway CORS'.
   * Leave the box beside 'Configure as proxy resource' unchecked.
-  * Click 'Create Resource'.  Note: resource creation may take a few minutes.
-* 
+  * Click 'Create Resource'.  Note: resource creation may take a few minutes, and you may have to refresh the page.
+* Click to highlight the newly-created resource, click the 'Actions' button, and select 'Create Method'.  From the tiny drop-drown menu that appears beneath the resource name, select 'GET' and click the check-mark button to confirm. 
+  * For the Integration type, select 'Lambda Function'.
+  * Leave the box beside 'Use Lambda Proxy Integration' unchecked.
+  * Select your region
+  * Start typing the name of your Lambda function, the select if from the list that appears beneath
+  * Check the box beside 'Use Default Timeout'
+  * Click the 'Save' button
+  * In the modal that pops up, click 'OK' to add permission to the specified lambda function
+* Click on the newly-created method, then click 'Integration Request' in the Method Execution diagram to the right.
+  * Scroll down and click the black arrow beside 'Mapping Templates'.
+  * For 'Request body passthrough', select 'When there are no templates defined (recommended)'.
+  * Click the 'plus' button beside 'Add mapping template, enter 'application/json', and click the check-mark button.
+  * In the modal that pops up, click 'Yes, secure this integration'.
+  * Scroll down and click the drop-down menu beside 'Generate template' and select 'Method Request passthrough'. This will populate the box with boilerplate code.
+  * Click 'Save' Note: nothing will happen upon clicking 'save' -- that's normal. 
+  * Use your browser's 'Back' button to return to the Method Execution diagram.
+
+  
+
+
