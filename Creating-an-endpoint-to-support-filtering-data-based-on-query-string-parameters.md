@@ -11,7 +11,7 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
   * For the Integration type, select 'Lambda Function'.
   * Leave the box beside 'Use Lambda Proxy Integration' unchecked.
   * Select your region
-  * Start typing the name of your Lambda function, then select if from the list that appears beneath
+  * Start typing the name of your Lambda function, then select it from the list that appears beneath
   * Check the box beside 'Use Default Timeout'
   * Click the 'Save' button
   * In the modal that pops up, click 'OK' to add permission to the specified lambda function
