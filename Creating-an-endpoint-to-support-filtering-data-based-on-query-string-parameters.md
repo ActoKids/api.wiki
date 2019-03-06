@@ -43,14 +43,15 @@ _var qs = event.params.querystring;_
 * Define an object to store the parameters passed to DynamoDB.  Attributes include:
   * TableName : \<name of DynamoDB table\>
   * FilterExpression : \<string of the form AttributeName OPERATOR :AttributeValueKey\> <br/>
-  For example: FilterExpression: 'contact_email = :contact_email' <br/> where ':contact_email' is a defined value in the ExpressionAttributeValues 
+  **For example:** <br/> FilterExpression: 'contact_email = :contact_email' <br/> 
+  ...where ':contact_email' is a defined value in the ExpressionAttributeValues 
   object.
   * ExpressionAttributeValues : \< Keys (strings preceded by a colon) and values on which the data shall be filtered \><br/>
- For example: <br/>
+ **For example:** <br/>
  ExpressionAttributeValues: {':contact_name' : qs.contact_name} <br/>
- Where 'contact_name' is a db attribute value, and qs.contact_name is a reference to the value query string parameter, 'contact_name'.
+ ...where 'contact_name' is a db attribute value, and qs.contact_name is a reference to the value of the query string parameter, 'contact_name'.
 * Pass parameters to the 'scan' method of the DocumentClient and await results. <br/>
-For example: <br/>
+**For example:** <br/>
 _const items = await docClient.scan(params).promise();_ <br/>
 
 
