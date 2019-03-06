@@ -30,6 +30,16 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
     * For the Integration type, select 'Lambda Function'
     * Click the 'Save' button
 *  Click the 'Actions' button, select 'Deploy API', choose a Deployment stage, and click 'Deploy'.  
+
+# Access Query String Parameters within Lambda, and use to filter DynamoDB scan results
+* Import the AWS sdk, and instantiate a reference to the DynamoDB Document client:
+For example: <br/>
+_const AWS = require('aws-sdk');_
+_const docClient = new AWS.DynamoDB.DocumentClient({ region: 'us-east-2'});_
+
+* API Gateway attaches query string parameters to the event object.  They can be accessed by referencing the event.params.querystring object.  For example: <br/>
+_var qs = event.params.querystring;_
+* 
  
 
    
