@@ -22,7 +22,7 @@ Outdoors & Nature, Music, Art, Museum, Sports, Zoo, Camp, Other for this event"
 * "disability_types": "array string - this is a list of the disability types based on the filters including:
 Cognitive, Sensory, Vision, Mobility, Hearing, Wheelchair bathrooms, adaptive equipment, etc
 targeted-available for this event"
-* "inclusive": "boolean - if the event is inclusive or not"
+* "inclusive_event": "boolean - if the event is inclusive or not"
 * "event_status": "enum string - pending, approved, cancelled, deleted"
 * "approver": "string - this is the name of the admin that approved the event"
 * "created_timestamp": "datetime - this is the date/time stamp from when an event record was created"
