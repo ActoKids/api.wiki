@@ -1,6 +1,6 @@
 Note: This wiki assumes an existing API configured with a custom domain name, and an existing Lambda function.
 
-# Create Resource in API Gateway
+# Part 1: Create Resource in API Gateway
 * From the API Gateway console, select the appropriate API from the list of available APIs
 * Click to highlight a resource (e.g. '/events'), click the 'Actions' button, and select 'Create Resource'.
   * Enter a name for the resource (e.g  'eventsFilter').  This will also be the Resource Path name (e.g. /events/eventsFilter).
@@ -31,7 +31,7 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
     * Click the 'Save' button
 *  Click the 'Actions' button, select 'Deploy API', choose a Deployment stage, and click 'Deploy'.  
 
-# Access Query String Parameters within Lambda, and use to filter DynamoDB scan results
+# Part 2: Access Query String Parameters within Lambda, and use to filter DynamoDB scan results
 * Import the AWS sdk, and instantiate a reference to the DynamoDB Document client:
 For example: <br/>
 _const AWS = require('aws-sdk');_
