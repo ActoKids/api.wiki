@@ -27,7 +27,7 @@ Note: This wiki assumes an existing API configured with a custom domain name, an
   * Enter '200' and click the check-mark button.
   * Click the method name from the Resources tree to return to the Method Execution diagram.
   * Click to highlight the 'Options' method
-    * For the Integration type, select 'Lambda Function'
+    * For the Integration type, select 'Mock'
     * Click the 'Save' button
 *  Click the 'Actions' button, select 'Deploy API', choose a Deployment stage, and click 'Deploy'.  
 
