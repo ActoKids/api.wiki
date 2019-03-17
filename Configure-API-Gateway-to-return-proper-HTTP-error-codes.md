@@ -16,10 +16,10 @@
   * If you are using the handler's callback parameter, the code would look like `callback(JSON.stringify(error), null)`
 
 # Part 3: Add an Integration Response
-* Return to the Method Execution Diagram by clicking the Method name beneath the list of Resources.
+* From the API Gateway console, return to the Method Execution Diagram by clicking the Method name beneath the list of Resources.
 * Click 'Integration Response'
 * Click 'Add integration response'
-* For 'Lambda Error Regex', enter a regular expression for the property that you added to error object in Lambda (see part 2), or for any other unique string in the error object.  For example, if you had added the property, `statusCode: 500` , to the error object in your Lambda function, you would enter `.*"statusCode":500.*`
+* For 'Lambda Error Regex', enter a regular expression for the property that you added to the error object in Lambda (see part 2).  For example, if you had added the property, `statusCode: 500` , to the error object in your Lambda function, you would enter `.*"statusCode":500.*`
 * For 'Method response status', select the desired status code from the drop-down. Note: if the drop-down is empty, make sure you've completed Part 1 of this wiki. 
 * For 'Content handling', select 'Passthrough' from the drop-down
 * Click the 'Save' Button
