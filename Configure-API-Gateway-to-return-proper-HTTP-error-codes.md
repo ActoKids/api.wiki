@@ -12,7 +12,7 @@
 * In the Function code editor, find the code block that handles errors of the type defined in the Method Response.  For example, an error related to connecting to or retrieving data from DynamoDB should ultimately result in an HTTP status code of 500.
 * Use the static method, JSON.stringify() to parse the error object into a string before it is returned.
   * If you are returning an error response directly, the code would look like `return JSON.stringify(error)`
-
+  * If you are using the handler's callback parameter, the code would look like `callback(JSON.stringify(error), null)`
 
 # Part 3: Add an Integration Response
 * Return to the Method Execution Diagram by clicking the Method name beneath the list of Resources.
