@@ -9,7 +9,7 @@
 
 # Part 2: Configure Lambda function
 * From the Lambda console, select the function that will be triggered by a given API Gateway Resource and Method (e.g the function triggered by a GET request on /events)
-* In the Function code editor, find the code block that handles errors of the type defined in the Method Response.  For example, an error related to connecting to or retrieving data from DynamoDB should ultimately result in an HTTP status code of 500.
+* In the Function code editor, find the code block that handles errors of the type defined in the Method Response.  For example, an error related to connecting to DynamoDB should ultimately result in an HTTP status code of 500.
 * Add a property to the event object, so that it can be referenced later in the Integration Response Mapping Template (see Part 3).  For example, if the error should result in a status code of 500, you might modify the error object as follows: `error['statusCode'] = 500`
 * Use the static method, JSON.stringify() to parse the error object into a string before it is returned.
   * If you are returning an error response directly, the code would look like `return JSON.stringify(error)`
