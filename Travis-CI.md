@@ -1,5 +1,5 @@
 **Continuous Deployment is set up for the API team.**
-**This page includes instructions on setting up continuous integration for Crawler application using GitHub and Travis-CI.**
+**This page includes instructions on setting up continuous integration for API application using GitHub and Travis-CI.**
 
      Travis CI is a hosted, distributed continuous integration service used to build and test software projects hosted at GitHub.
 
