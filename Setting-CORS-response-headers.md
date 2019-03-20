@@ -14,7 +14,7 @@
 * Enter '200' and click the check-mark button
 
 # Part 2: Configure Methods  
-* From the list of available Resources, click to to select a Method (e.g. GET) from beneath one of the Resources (e.g /events).
+* From the Resource List, click to to select a Method (e.g. GET) from beneath Resource on which you have enabled CORS (e.g /events).
 * From the Method Execution Diagram on the right, click 'Method Response'.
    * Click 'Add Response'
    * Enter the number for the desired HTTP status code (e.g. 200 for ok, or 500 for a generic server error) and click the check mark button to confirm. Add additional status codes in the same manner, as needed. 
@@ -25,6 +25,7 @@
         * Access-Control-Allow-Headers
         * Access-Control-Allow-Origin
         * Access-Control-Allow-Methods
+* Repeat for all Methods, including OPTIONS
 
 # Part 3: Add an Integration Response
 * Return to the Method Execution Diagram and click 'Integration Response'.
@@ -48,5 +49,7 @@
    Date,Authorization,X-Api-Key,x-requested-with'
    Access-Control-Allow-Origin: 'https://example.com'
    Access-Control-Allow-Methods: 'POST,GET,OPTIONS'
+  * Click 'Save' button
+* Repeat for all Methods
 
 
