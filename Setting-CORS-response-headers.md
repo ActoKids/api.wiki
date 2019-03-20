@@ -6,12 +6,30 @@
 * Leave all options as default (Methods: GET, OPTIONS; Access-Control-Allow-Headers: 'Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token'; Access-Control-Allow-Origin: '*').
 Click 'Enable CORS and replace existing CORS headers'.
 * In the modal that pops up, click 'Yes, replace existing values'.
+* Click on the newly-created OPTIONS method
+* From the Method Execution Diagram on the right, click 'Integration Request'
+* Make sure the selected Integration type is 'Mock'
+* Return to the Meth Execution Diagram and click 'Method Response'.
+* Click 'Add Response'
+* Enter '200' and click the check-mark button
 
 # Part 2: Configure Methods  
 * From the list of available Resources, click to to select a Method (e.g. GET) from beneath one of the Resources (e.g /events).
 * From the Method Execution Diagram on the right, click 'Method Response'.
    * Click 'Add Response'
    * Enter the number for the desired HTTP status code (e.g. 500 for a generic server error) and click the check mark button to confirm. Add additional status codes in the same manner, as needed. 
+    * Click the black arrow beside the newly-created HTTP status.
+    * Click 'Add Header'
+    * Add the following headers:
+       * X-Requested-With
+       * Access-Control-Allow-Headers
+       * Access-Control-Allow-Origin
+       * Access-Control-Allow-Methods
+
+
+
+
+
 
 # Part 2: Configure Lambda function
 * From the Lambda console, select the function that will be triggered by a given API Gateway Resource and Method (e.g the function triggered by a GET request on /events)
