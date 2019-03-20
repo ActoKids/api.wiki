@@ -52,4 +52,6 @@
   * Click 'Save' button
 * Repeat for all Methods
 
+Click the 'Actions' menu button and select 'Deploy API'. Choose a deployment stage and click 'Deploy'.
+
 
