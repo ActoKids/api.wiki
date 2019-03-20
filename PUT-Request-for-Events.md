@@ -11,7 +11,9 @@
 ### Important curl notes
 * The event id is passed as the request path paramter
 * Failure responses:
-* * Error 400 for an event id that does adhere to uuid standards
-**  Error 500 for failure to connect to database
+
+  * Error 400 for an event id that does adhere to uuid standards
+
+  *  Error 500 for failure to connect to database
 
 [Lambda Code](https://github.com/ActoKids/api/pull/68/commits/26e9dc26abd2d12f2760f611452e0e1998008955)
