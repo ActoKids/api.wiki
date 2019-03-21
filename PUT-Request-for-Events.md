@@ -1,6 +1,6 @@
 # PUT Event object to DynamoDB
 
-### GET an Event Id to update
+### GET an event id to update
 
 `curl -v https://si9g90zykc.execute-api.us-west-2.amazonaws.com/prod/events/`
 
