@@ -43,7 +43,7 @@
      Date,Authorization,X-Api-Key,x-requested-with'
      Access-Control-Allow-Origin: '*'
      Access-Control-Allow-Methods: 'POST,GET,OPTIONS'
-  * To restrict access to a given domain (e.g. https:example.com), edit the Response Headers with mappings as follows:
+  * To restrict access to a given domain (e.g. https://example.com), edit the Response Headers with mappings as follows:
    X-Requested-With: 'https://example.com'
    Access-Control-Allow-Headers: 'Content-Type,X-Amz- 
    Date,Authorization,X-Api-Key,x-requested-with'
